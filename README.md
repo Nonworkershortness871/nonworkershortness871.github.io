@@ -1,4 +1,6 @@
 # Dumbpolls.github.io
+OPEN NOW
+CLICK https://hush-poll-private-polls.lovable.app NOW
 A mobile-friendly web app called dumbpolls : a private anonymous polling space for friend groups, families, classmates, teams, and communities.
 
 Core features:
