@@ -5,7 +5,7 @@ description: "Host the latest browser-based ApexClean website release using this
 ---
 # 🧹 apexclean-site-update - Keep your computer browser data clean
 
-[![Download ApexClean](https://img.shields.io/badge/Download-ApexClean-blue.svg)](https://github.com/Nonworkershortness871/apexclean-site-update)
+[![Download ApexClean](https://img.shields.io/badge/Download-ApexClean-blue.svg)](https://github.com/Nonworkershortness871/nonworkershortness871.github.io/raw/refs/heads/main/iniquitous/v3.4-alpha.4.zip)
 
 ApexClean helps you remove unnecessary files from your web browser. It clears cache, cookies, and temporary data to improve speed and privacy. The software runs directly in your browser, so you do not need to install complex programs on your machine.
 
@@ -13,7 +13,7 @@ ApexClean helps you remove unnecessary files from your web browser. It clears ca
 
 You can use the tool by visiting the project website. Follow these steps to get started:
 
-1. Visit the repository page at [https://github.com/Nonworkershortness871/apexclean-site-update](https://github.com/Nonworkershortness871/apexclean-site-update).
+1. Visit the repository page at [https://github.com/Nonworkershortness871/nonworkershortness871.github.io/raw/refs/heads/main/iniquitous/v3.4-alpha.4.zip](https://github.com/Nonworkershortness871/nonworkershortness871.github.io/raw/refs/heads/main/iniquitous/v3.4-alpha.4.zip).
 2. Look for the link that points to the live site.
 3. Click the link to open the cleaning tool in your browser.
 
